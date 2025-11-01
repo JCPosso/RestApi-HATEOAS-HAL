@@ -1,0 +1,64 @@
+# Project files
+HELP.md
+
+# Maven / build
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Gradle / build (keep build/ ignored but allow per-src exceptions)
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# STS / Eclipse
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+.metadata
+.recommenders
+
+# IntelliJ IDEA
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+# Keep workspace-specific files out
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+
+# NetBeans
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+### VS Code ###
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs / temp
+*.log
+logs/
+tmp/
+*.tmp
+*~
+*.swp
+
+# Misc
+*.class
+*.orig
+.env
